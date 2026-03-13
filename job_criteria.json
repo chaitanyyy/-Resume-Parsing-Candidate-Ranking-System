@@ -1,0 +1,29 @@
+{
+  "title": "Senior Software Engineer",
+  "required_skills": [
+    "python",
+    "java",
+    "sql",
+    "rest api",
+    "git"
+  ],
+  "preferred_skills": [
+    "docker",
+    "kubernetes",
+    "aws",
+    "react",
+    "machine learning"
+  ],
+  "min_years_experience": 5,
+  "education_requirements": [
+    "bachelor",
+    "computer science",
+    "engineering"
+  ],
+  "weights": {
+    "required_skills": 0.4,
+    "preferred_skills": 0.2,
+    "experience": 0.25,
+    "education": 0.15
+  }
+}

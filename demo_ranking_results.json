@@ -1,0 +1,125 @@
+{
+  "job_title": "Senior Python Developer",
+  "total_candidates": 5,
+  "ranking_date": null,
+  "criteria": {
+    "required_skills": [
+      "python",
+      "django",
+      "postgresql",
+      "rest api"
+    ],
+    "preferred_skills": [
+      "docker",
+      "aws",
+      "redis"
+    ],
+    "min_years_experience": 5,
+    "education_requirements": [
+      "bachelor",
+      "computer science"
+    ]
+  },
+  "ranked_candidates": [
+    {
+      "candidate_name": "Sarah Chen",
+      "candidate_email": "sarah.chen@email.com",
+      "total_score": 88.5,
+      "skills_score": 100.0,
+      "experience_score": 84.0,
+      "education_score": 50.0,
+      "matched_required_skills": [
+        "python",
+        "django",
+        "postgresql",
+        "rest api"
+      ],
+      "matched_preferred_skills": [
+        "docker",
+        "aws",
+        "redis"
+      ],
+      "missing_required_skills": [],
+      "rank": 1
+    },
+    {
+      "candidate_name": "Michael Rodriguez",
+      "candidate_email": "m.rodriguez@email.com",
+      "total_score": 64.0,
+      "skills_score": 72.5,
+      "experience_score": 82.0,
+      "education_score": 0.0,
+      "matched_required_skills": [
+        "python",
+        "django",
+        "postgresql"
+      ],
+      "matched_preferred_skills": [
+        "docker",
+        "aws"
+      ],
+      "missing_required_skills": [
+        "rest api"
+      ],
+      "rank": 2
+    },
+    {
+      "candidate_name": "David Kim",
+      "candidate_email": "david.kim@email.com",
+      "total_score": 45.0,
+      "skills_score": 62.5,
+      "experience_score": 0.0,
+      "education_score": 50.0,
+      "matched_required_skills": [
+        "python",
+        "django",
+        "postgresql"
+      ],
+      "matched_preferred_skills": [
+        "aws"
+      ],
+      "missing_required_skills": [
+        "rest api"
+      ],
+      "rank": 3
+    },
+    {
+      "candidate_name": "Emily Watson",
+      "candidate_email": "emily.watson@email.com",
+      "total_score": 34.5,
+      "skills_score": 45.0,
+      "experience_score": 0.0,
+      "education_score": 50.0,
+      "matched_required_skills": [
+        "python",
+        "postgresql"
+      ],
+      "matched_preferred_skills": [
+        "docker"
+      ],
+      "missing_required_skills": [
+        "django",
+        "rest api"
+      ],
+      "rank": 4
+    },
+    {
+      "candidate_name": "Jennifer Martinez",
+      "candidate_email": "j.martinez@email.com",
+      "total_score": 28.5,
+      "skills_score": 35.0,
+      "experience_score": 0.0,
+      "education_score": 50.0,
+      "matched_required_skills": [
+        "python",
+        "postgresql"
+      ],
+      "matched_preferred_skills": [],
+      "missing_required_skills": [
+        "django",
+        "rest api"
+      ],
+      "rank": 5
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "job_title": "Senior Software Engineer",
+  "total_candidates": 1,
+  "ranking_date": null,
+  "criteria": {
+    "required_skills": [
+      "python",
+      "java",
+      "sql",
+      "rest api",
+      "git"
+    ],
+    "preferred_skills": [
+      "docker",
+      "kubernetes",
+      "aws",
+      "react",
+      "machine learning"
+    ],
+    "min_years_experience": 5,
+    "education_requirements": [
+      "bachelor",
+      "computer science",
+      "engineering"
+    ]
+  },
+  "ranked_candidates": [
+    {
+      "candidate_name": "CHAITANYA MANE",
+      "candidate_email": "Chaitany4113@gmail.com",
+      "total_score": 34.0,
+      "skills_score": 40.0,
+      "experience_score": 0.0,
+      "education_score": 66.67,
+      "matched_required_skills": [
+        "python",
+        "sql"
+      ],
+      "matched_preferred_skills": [
+        "aws",
+        "machine learning"
+      ],
+      "missing_required_skills": [
+        "java",
+        "rest api",
+        "git"
+      ],
+      "rank": 1
+    }
+  ]
+}

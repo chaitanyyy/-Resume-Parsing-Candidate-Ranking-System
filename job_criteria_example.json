@@ -1,0 +1,34 @@
+{
+  "title": "Senior Python Developer",
+  "required_skills": [
+    "python",
+    "django",
+    "flask",
+    "rest api",
+    "postgresql",
+    "git",
+    "sql"
+  ],
+  "preferred_skills": [
+    "docker",
+    "kubernetes",
+    "aws",
+    "react",
+    "redis",
+    "elasticsearch",
+    "ci/cd"
+  ],
+  "min_years_experience": 5,
+  "education_requirements": [
+    "bachelor",
+    "computer science",
+    "engineering",
+    "software"
+  ],
+  "weights": {
+    "required_skills": 0.40,
+    "preferred_skills": 0.20,
+    "experience": 0.25,
+    "education": 0.15
+  }
+}
